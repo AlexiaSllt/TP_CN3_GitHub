@@ -1,7 +1,7 @@
-# TP CN3 - Gestion de projet avec GitHub
+# TP Culture Numérique 3 - Gestion de projet avec GitHub
 
 ## Contexte du projet
-Ce dépôt a été créé dans le cadre du TP CN3 afin de mettre en pratique l'utilisation de Git et GitHub pour suivre et documenter un projet informatique. Il regroupe mes exercices de programmation Java réalisés sur NetBeans.
+Ce dépôt a été créé dans le cadre du TP Culture Numérique 3 afin de mettre en pratique l'utilisation de Git et GitHub pour suivre et documenter un projet informatique. Il regroupe mes exercices de programmation Java réalisés sur NetBeans.
 
 ## Objectifs
 - Apprendre à créer et gérer un dépôt GitHub.
